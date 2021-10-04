@@ -8,7 +8,11 @@ Resources for daily updates:
 ### What is Cloud Native ?
 Concept of building applications that can take advantage of cloud offerings such as scale, elasticity, resiliency. This is done by using tools such as containers, service meshes, micro services, immutable infrastructure, APIs. Technologies that enable cloud native apps are - Kubernetes, Docker, Serverless, APIs, Kafka, More info... [CNCF](https://www.cncf.io)
 
+### What is Domain Driven Design (DDD) ? 
 
+
+### What is a service mesh ? How is it different than Microservices ?
+It is a control mechanism in the realm of micro services to control and have a common way to establish communication between components to share data. In absence of service mesh, micro services have to write custom code in each component to communicate with other components to send or receive data. With service mesh there is a unified approach to share data. [More from RedHat](https://www.redhat.com/en/topics/microservices/what-is-a-service-mesh)
 
 
  
