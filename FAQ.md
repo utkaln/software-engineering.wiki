@@ -14,5 +14,11 @@ Concept of building applications that can take advantage of cloud offerings such
 ### What is a service mesh ? How is it different than Microservices ?
 It is a control mechanism in the realm of micro services to control and have a common way to establish communication between components to share data. In absence of service mesh, micro services have to write custom code in each component to communicate with other components to send or receive data. With service mesh there is a unified approach to share data. [More from RedHat](https://www.redhat.com/en/topics/microservices/what-is-a-service-mesh)
 
+### How to choose CI/CD options between Jenkins or Argo CD ?
 
- 
+
+### How to choose between Confluent and MSK provided by AWS for data streaming ?
+Confluent provides a custom component on top of Kafka by providing lot of additional capabilities built in. MSK is more like a managed Kafka service, so not a lot of utility beyond. [Incomplete]
+
+
+
